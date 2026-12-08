@@ -124,7 +124,7 @@ Most districts on Google Workspace use one of these:
 - **Google Vault:** create a matter, search the mailbox(es) in question, and export the results in **MBOX** format.
 - **Google Takeout:** export a single account's Mail as MBOX.
 
-Put all the `.mbox` files for one request into **one folder**. Subfolders are fine too, since the tool looks inside them if the main folder has none.
+Put all the `.mbox` files for one request into **one folder**. Subfolders are fine: the tool searches the folder you choose **and every folder inside it**, so a Vault export can be used just as it is. (It skips its own `redacted` output folders, so it never processes the same mail twice.)
 
 ### Your people list (CSV)
 
@@ -220,7 +220,7 @@ Then you point it at your folder, confirm, and let it run.
 **For IT staff:** you can also run it directly, with no menus:
 
 ```bash
-python3 redact_mbox.py /path/to/folder        # a whole folder
+python3 redact_mbox.py /path/to/folder        # a folder and all its subfolders
 python3 redact_mbox.py inbox.mbox             # one file
 python3 redact_mbox.py /path/to/folder -y     # skip the confirmation screens
 python3 redact_mbox.py --setup                # change settings
