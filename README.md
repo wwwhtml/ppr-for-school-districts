@@ -164,9 +164,9 @@ The first time you run the tool, it explains what it does and then asks a few qu
 
 | Step | What it asks | Example |
 |---|---|---|
-| 1 | Your district's name | `Springfield Unified School District` |
-| 2 | Your email domain(s) | `springfieldusd.org` |
-| 3 | A separate student domain, if you have one | `students.springfieldusd.org` |
+| 1 | Your district's name | `Example Unified School District` |
+| 2 | Your email domain(s) | `example.org` |
+| 3 | A separate student domain, if you have one | `students.example.org` |
 | 4 | Your student email format | *First 2 letters + last name + digits* → `jadoe23` |
 | 5 | Your people list(s) | It shows which columns it found so you can confirm |
 | 6 | Whose names to redact | Everyone, or students only |
@@ -192,8 +192,8 @@ Each time you start the tool, it shows your saved settings **before doing anythi
 ```
   SAVED SETTINGS - please check before continuing
   ----------------------------------------------------------------
-  District            : Springfield Unified School District
-  District domain(s)  : springfieldusd.org
+  District            : Example Unified School District
+  District domain(s)  : example.org
   Student email format: First 2 letters of first name + last name + digits
   Names redacted      : everyone (staff + students)
 
