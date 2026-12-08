@@ -1,0 +1,7 @@
+First Name [Required],Last Name [Required],Email Address [Required],Org Unit Path [Required],Preferred Name,School ID,District ID,State ID,Birth Date
+Avery,Quintana,aquintana@example.org,/Staff/Teachers,,,,,
+Dana,Whitlock,dwhitlock@example.org,/Staff/Office,,,,,
+Jaylen,Okonkwo,jaokonkwo31@example.org,/Students/Grade 6,Jay,104455,2210455,7712093345,12/08/2014
+Marisol,Esperanza-Vidal,maesperanza-vidal30@example.org,/Students/Grade 7,,104456,2210456,7712093346,03/21/2013
+Will,Brown,wibrown31@example.org,/Students/Grade 6,,104457,2210457,7712093347,07/04/2014
+Grace,Lindqvist,grlindqvist29@example.org,/Students/Grade 8,Gracie,104458,2210458,7712093348,11/30/2012
