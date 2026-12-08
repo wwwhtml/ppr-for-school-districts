@@ -396,4 +396,4 @@ This tool is provided **as-is**, free of charge, to help school districts with p
 
 ---
 
-<p align="center"><i>Built by a school district, for school districts. 🏫</i></p>
+<p align="center"><i>Imagine the hours we'd save if we all shared. 🏫</i></p>
