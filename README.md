@@ -2,7 +2,8 @@
 
 **A free, simple tool that helps school districts redact email archives for public records requests: student names, email addresses, ID numbers and birth dates, removed in minutes instead of weeks.**
 
-No subscriptions. No cloud uploads. No AI services. Just one Python script that runs on your own computer.
+No subscriptions. No cloud uploads. No AI services. Just one Python script that runs on your own computer. 
+Coded by Claude AI, after several days of back-and-forths.
 
 ---
 
